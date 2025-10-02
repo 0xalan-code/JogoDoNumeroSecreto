@@ -1,0 +1,19 @@
+body {
+    background-image: url("https://previews.123rf.com/images/galinadarla/galinadarla1705/galinadarla170500153/82123265-seamless-pattern-with-question-marks-same-sizes-small-black-background-vector.jpg");
+}
+.geral {
+    background-image: url("https://media.istockphoto.com/id/1023347350/pt/foto/question-mark-3d-red-interrogation-point-asking-sign-punctuation-mark-isolated-on-white.jpg?s=612x612&w=0&k=20&c=UBYpjHsOvZEf0HS1rAUi3peXV_mJCiyngadg2KQ4STs=");
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 5px solid darkgray;
+    border-radius: 20px;
+    margin: 0 auto;
+    width: 500px;
+    margin-top: 200px;
+    gap: 50px;
+    box-shadow: 20px 20px 20px;
+    
+}
